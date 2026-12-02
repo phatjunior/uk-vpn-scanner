@@ -1,8 +1,8 @@
 {
   "47.253.226.114": {
-    "ok": 8.56932336936158,
-    "fail": 1.4306766306384207,
-    "last_seen": "2026-12-01T06:37:36.945726+00:00",
+    "ok": 8.712391032425423,
+    "fail": 1.2876089675745785,
+    "last_seen": "2026-12-02T05:38:16.118828+00:00",
     "node": {
       "raw": "vless://055a1ce8-2a16-4a0d-a2c2-22826c9b2413@47.253.226.114:443?security=reality&encryption=none&pbk=Svl81isn16RPAFnjtmYw7A6TPnsEPLHuYYaJht65Rzc&host=/?TELEGRAM--MARAMBASHI--MARAMBASHI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com#EPODONIOS",
       "host": "47.253.226.114",
@@ -20,9 +20,9 @@
     "first_seen": "2026-06-17T00:00:00.000000+00:00"
   },
   "2.59.183.167": {
-    "ok": 9.950991379383966,
-    "fail": 0.04900862061603471,
-    "last_seen": "2026-12-01T06:37:36.945602+00:00",
+    "ok": 9.95589224144557,
+    "fail": 0.04410775855443124,
+    "last_seen": "2026-12-02T05:38:16.118683+00:00",
     "node": {
       "raw": "vless://301d514e-4aa0-47b0-ba44-a0cb891cd52f@2.59.183.167:443?security=reality&encryption=none&pbk=OZVjfQBboTDTBw0baMFqzVPsVUI4FNQmspTEb0b0zW4&headerType=none&fp=chrome&type=tcp&sni=www.samsung.com&sid=a1b2c3d4# By EbraSha ⛓️",
       "host": "2.59.183.167",
@@ -40,9 +40,9 @@
     "first_seen": "2026-06-17T00:00:00.000000+00:00"
   },
   "159.89.87.21": {
-    "ok": 9.944217184676933,
-    "fail": 0.05578281532306852,
-    "last_seen": "2026-12-01T06:37:36.945617+00:00",
+    "ok": 9.94979546620924,
+    "fail": 0.050204533790761674,
+    "last_seen": "2026-12-02T05:38:16.118700+00:00",
     "node": {
       "raw": "vless://14c80e0e-f7ce-4991-94fc-99a1db4a9b1e@159.89.87.21:28190?flow=xtls-rprx-vision&fp=chrome&host=%40sylphnet&pbk=ZJRnFU-1s1JOnO8E9uZ7b00l1fPEh63fGRbdBANFRno&security=reality&sni=aws.amazon.com&type=tcp# By EbraSha 🌪️",
       "host": "159.89.87.21",
@@ -60,8 +60,8 @@
     "first_seen": "2026-06-17T00:00:00.000000+00:00"
   },
   "47.251.25.74": {
-    "ok": 6.774587144404967,
-    "fail": 3.2254128555950357,
+    "ok": 6.09712842996447,
+    "fail": 3.9028715700355323,
     "last_seen": "2026-12-01T06:37:36.945779+00:00",
     "node": {
       "raw": "vless://18805ff3-b420-45de-af18-93be14024ae8@47.251.25.74:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.amazon.com&fp=chrome&security=reality&pbk=H56cOJhw0xw76lDEpt7IuJJmVGemK6_CK34KtHwDMX8&sid=# By EbraSha 🪖",
@@ -80,9 +80,9 @@
     "first_seen": "2026-06-17T00:00:00.000000+00:00"
   },
   "43.108.48.169": {
-    "ok": 9.947665236697265,
-    "fail": 0.0523347633027361,
-    "last_seen": "2026-12-01T06:37:36.945610+00:00",
+    "ok": 9.952898713027539,
+    "fail": 0.04710128697246249,
+    "last_seen": "2026-12-02T05:38:16.118693+00:00",
     "node": {
       "raw": "vless://cdb7d825-9892-4d6f-80b8-7add83159dac@43.108.48.169:40701?encryption=none&type=raw&headerType=none&security=reality&fp=chrome&pbk=TWuVILeiSXfCSMZPsqNHtRquNALPRaW5Z51I63zdLEA&sni=amazon.com&sid=7ef3a8ab2886# By EbraSha 🧠",
       "host": "43.108.48.169",
@@ -100,6 +100,13 @@
     "first_seen": "2026-06-17T00:00:00.000000+00:00"
   },
   "__scan_history": [
+    {
+      "timestamp": "2026-12-02T05:38:16.121767+00:00",
+      "total_scanned": 66,
+      "working": 51,
+      "dead": 15,
+      "success_rate": 77.3
+    },
     {
       "timestamp": "2026-12-01T06:37:36.947798+00:00",
       "total_scanned": 66,
@@ -302,18 +309,11 @@
       "working": 51,
       "dead": 54,
       "success_rate": 48.6
-    },
-    {
-      "timestamp": "2026-11-18T21:46:41.868124+00:00",
-      "total_scanned": 110,
-      "working": 57,
-      "dead": 53,
-      "success_rate": 51.8
     }
   ],
   "103.75.118.228": {
-    "ok": 1.737489782164692,
-    "fail": 8.26251021783531,
+    "ok": 1.5637408039482228,
+    "fail": 8.436259196051779,
     "first_seen": "2026-07-14T19:43:35.367623+00:00",
     "last_seen": "2026-11-25T14:06:02.922974+00:00",
     "node": {
@@ -332,10 +332,10 @@
     }
   },
   "67.220.73.204": {
-    "ok": 8.412024731211027,
-    "fail": 1.587975268788973,
+    "ok": 8.570822258089924,
+    "fail": 1.4291777419100757,
     "first_seen": "2026-07-15T03:20:56.363090+00:00",
-    "last_seen": "2026-12-01T06:37:36.945733+00:00",
+    "last_seen": "2026-12-02T05:38:16.118835+00:00",
     "node": {
       "raw": "vless://814bd064-544d-4255-a070-5705c03f6da9@67.220.73.204:18662?security=reality&type=tcp&sni=www.apple.com&fp=chrome&flow=xtls-rprx-vision&sid=48050fab&pbk=k2hPp0tTW0Da-HK94wYpSCLbuK44LfGqC2MSJIM1Ti0#EPODONIOS",
       "host": "67.220.73.204",
@@ -352,10 +352,10 @@
     }
   },
   "167.17.69.171": {
-    "ok": 9.999999975430411,
-    "fail": 2.456959043458638e-08,
+    "ok": 9.99999997788737,
+    "fail": 2.2112631391127743e-08,
     "first_seen": "2026-07-29T19:37:54.186889+00:00",
-    "last_seen": "2026-12-01T06:37:36.945524+00:00",
+    "last_seen": "2026-12-02T05:38:16.118577+00:00",
     "node": {
       "raw": "vless://00144519-7e0d-476b-8d28-435576af9262@167.17.69.171:443?encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=ALT8hIGeZEhi0sQFbXP_ntBg8Xo-v7i0YCLrqTnBxRk&sid=0990d22f&type=tcp&headerType=none# By EbraSha 🕷️",
       "host": "167.17.69.171",
@@ -372,8 +372,8 @@
     }
   },
   "hk3n.wxgqlfx.vip": {
-    "ok": 2.5097339972956334,
-    "fail": 7.490266002704369,
+    "ok": 2.25876059756607,
+    "fail": 7.741239402433933,
     "first_seen": "2026-08-03T19:53:30.302158+00:00",
     "last_seen": "2026-12-01T06:37:36.945811+00:00",
     "node": {
@@ -392,10 +392,10 @@
     }
   },
   "free-amsterdam-node-1.cloudwidecdn.com": {
-    "ok": 9.999456808555488,
-    "fail": 0.0005431914445152565,
+    "ok": 9.99951112769994,
+    "fail": 0.0004888723000637308,
     "first_seen": "2026-08-07T20:53:49.447660+00:00",
-    "last_seen": "2026-12-01T06:37:36.945580+00:00",
+    "last_seen": "2026-12-02T05:38:16.118656+00:00",
     "node": {
       "raw": "vless://44ae52b9-76fc-444d-8e43-186b4384b80a@free-amsterdam-node-1.cloudwidecdn.com:443?security=reality&encryption=none&pbk=PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.apple.com&sid=1d86d17709852910# By EbraSha 🧩",
       "host": "free-amsterdam-node-1.cloudwidecdn.com",
@@ -412,10 +412,10 @@
     }
   },
   "86.54.28.75": {
-    "ok": 9.999756499228365,
-    "fail": 0.0002435007716376752,
+    "ok": 9.999780849305528,
+    "fail": 0.0002191506944739077,
     "first_seen": "2026-08-08T18:52:55.661347+00:00",
-    "last_seen": "2026-12-01T06:37:36.945572+00:00",
+    "last_seen": "2026-12-02T05:38:16.118648+00:00",
     "node": {
       "raw": "vless://44ae52b9-76fc-444d-8e43-186b4384b80a@86.54.28.75:443?security=reality&flow=xtls-rprx-vision&sni=www.apple.com&type=tcp&fp=chrome&pbk=PryGoq51ilG0eLUPl9i0xCvmk1xpwkyFSr_tG4GNLlU&sid=1d86d17709852910# By EbraSha 🦅",
       "host": "86.54.28.75",
@@ -432,10 +432,10 @@
     }
   },
   "83.147.18.3": {
-    "ok": 4.438793556633154,
-    "fail": 5.561206443366847,
+    "ok": 4.9949142009698395,
+    "fail": 5.005085799030162,
     "first_seen": "2026-08-12T11:07:36.512083+00:00",
-    "last_seen": "2026-11-30T15:08:19.414701+00:00",
+    "last_seen": "2026-12-02T05:38:16.118935+00:00",
     "node": {
       "raw": "vless://9f61cdf4-810d-4052-bbc7-2da0c8e20104@83.147.18.3:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=3iVJAIGPx6JMlhlRmfpGrHkSmLpHJ4CPvBBH7KsFrFA&sid=fd8cf7e1173f0edb# By EbraSha 🦇",
       "host": "83.147.18.3",
@@ -452,8 +452,8 @@
     }
   },
   "156.226.168.221": {
-    "ok": 3.409034143759588,
-    "fail": 6.590965856240415,
+    "ok": 3.068130729383629,
+    "fail": 6.931869270616374,
     "first_seen": "2026-08-13T20:56:47.600394+00:00",
     "last_seen": "2026-12-01T06:37:36.945805+00:00",
     "node": {
@@ -472,10 +472,10 @@
     }
   },
   "169.40.42.229": {
-    "ok": 9.999998870975494,
-    "fail": 1.1290245083319021e-06,
+    "ok": 9.999998983877944,
+    "fail": 1.016122057498712e-06,
     "first_seen": "2026-08-15T06:53:49.765438+00:00",
-    "last_seen": "2026-12-01T06:37:36.945558+00:00",
+    "last_seen": "2026-12-02T05:38:16.118630+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.229:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🌑",
       "host": "169.40.42.229",
@@ -492,10 +492,10 @@
     }
   },
   "169.40.42.231": {
-    "ok": 9.999999985472169,
-    "fail": 1.4527832302626117e-08,
+    "ok": 9.999999986924951,
+    "fail": 1.3075049072363506e-08,
     "first_seen": "2026-08-15T06:53:49.765541+00:00",
-    "last_seen": "2026-12-01T06:37:36.945517+00:00",
+    "last_seen": "2026-12-02T05:38:16.118564+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.231:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🚬",
       "host": "169.40.42.231",
@@ -512,10 +512,10 @@
     }
   },
   "169.40.42.89": {
-    "ok": 9.999999742414534,
-    "fail": 2.575854686767489e-07,
+    "ok": 9.999999768173081,
+    "fail": 2.31826921809074e-07,
     "first_seen": "2026-08-15T10:33:20.339828+00:00",
-    "last_seen": "2026-12-01T06:37:36.945538+00:00",
+    "last_seen": "2026-12-02T05:38:16.118601+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.89:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🌀",
       "host": "169.40.42.89",
@@ -532,10 +532,10 @@
     }
   },
   "169.40.42.74": {
-    "ok": 9.999999728933858,
-    "fail": 2.710661432135347e-07,
+    "ok": 9.999999756040472,
+    "fail": 2.4395952889218124e-07,
     "first_seen": "2026-08-15T10:33:20.339858+00:00",
-    "last_seen": "2026-12-01T06:37:36.945552+00:00",
+    "last_seen": "2026-12-02T05:38:16.118623+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.74:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🚨",
       "host": "169.40.42.74",
@@ -552,10 +552,10 @@
     }
   },
   "169.40.42.35": {
-    "ok": 9.999999737714115,
-    "fail": 2.6228588924708683e-07,
+    "ok": 9.999999763942704,
+    "fail": 2.3605730032237816e-07,
     "first_seen": "2026-08-15T14:33:27.714921+00:00",
-    "last_seen": "2026-12-01T06:37:36.945544+00:00",
+    "last_seen": "2026-12-02T05:38:16.118613+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.35:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🧩",
       "host": "169.40.42.35",
@@ -572,10 +572,10 @@
     }
   },
   "169.40.42.90": {
-    "ok": 9.999999999999943,
-    "fail": 6.020819294938778e-14,
+    "ok": 9.999999999999948,
+    "fail": 5.4187373654449e-14,
     "first_seen": "2026-08-16T10:33:22.001286+00:00",
-    "last_seen": "2026-12-01T06:37:36.945502+00:00",
+    "last_seen": "2026-12-02T05:38:16.118539+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.90:443?encryption=none&flow=xtls-rprx-vision&fp=&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&security=reality&sid=c39cc7310a&sni=yahoo.com&type=tcp# By EbraSha 📟",
       "host": "169.40.42.90",
@@ -592,10 +592,10 @@
     }
   },
   "169.40.42.202": {
-    "ok": 9.999999997395065,
-    "fail": 2.604936913619849e-09,
+    "ok": 9.999999997655559,
+    "fail": 2.344443222257864e-09,
     "first_seen": "2026-08-18T06:58:46.747233+00:00",
-    "last_seen": "2026-12-01T06:37:36.945509+00:00",
+    "last_seen": "2026-12-02T05:38:16.118552+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.202:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🌌",
       "host": "169.40.42.202",
@@ -613,9 +613,9 @@
   },
   "185.95.231.156": {
     "ok": 9.999999999999995,
-    "fail": 2.200856020639187e-17,
+    "fail": 1.9807704185752684e-17,
     "first_seen": "2026-08-18T18:52:15.995180+00:00",
-    "last_seen": "2026-12-01T06:37:36.945418+00:00",
+    "last_seen": "2026-12-02T05:38:16.118442+00:00",
     "node": {
       "raw": "vless://1f8cf47a-b66a-4916-979f-26edfcf44eea@185.95.231.156:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=8eXftARun6KH38UZhuqIfPR1VF2DLS9RMBZEnF5k6To&sid=a3a578ab&sni=www.apple.com# By EbraSha ♦️",
       "host": "185.95.231.156",
@@ -632,8 +632,8 @@
     }
   },
   "138.124.180.137": {
-    "ok": 0.6258326293322225,
-    "fail": 9.37416737066778,
+    "ok": 0.5632493663990003,
+    "fail": 9.436750633601003,
     "first_seen": "2026-08-20T04:47:28.071608+00:00",
     "last_seen": "2026-11-20T06:52:40.238329+00:00",
     "node": {
@@ -652,10 +652,10 @@
     }
   },
   "150.251.113.34": {
-    "ok": 6.29429143056327,
-    "fail": 3.7057085694367315,
+    "ok": 6.664862287506943,
+    "fail": 3.3351377124930583,
     "first_seen": "2026-08-24T10:47:11.142962+00:00",
-    "last_seen": "2026-12-01T06:37:36.945797+00:00",
+    "last_seen": "2026-12-02T05:38:16.118917+00:00",
     "node": {
       "raw": "vless://d7d724b5-17ce-4f3c-877d-dfbf0f07afa1@150.251.113.34:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&flow=xtls-rprx-vision&fp=&pbk=8yMLSTbkpJFfbgTjNzotzz7U8OT6AERrclgKdKrXXW8&security=reality&sid=150a627d15154cf2&sni=www.cloudflare.com&type=tcp# By EbraSha 🕷️",
       "host": "150.251.113.34",
@@ -672,10 +672,10 @@
     }
   },
   "209.200.246.148": {
-    "ok": 9.607725739153473,
-    "fail": 0.3922742608465288,
+    "ok": 9.646953165238125,
+    "fail": 0.3530468347618759,
     "first_seen": "2026-08-24T13:07:17.129162+00:00",
-    "last_seen": "2026-12-01T06:37:36.945686+00:00",
+    "last_seen": "2026-12-02T05:38:16.118783+00:00",
     "node": {
       "raw": "vless://ca52e2b6-fb9f-4dac-b6dc-49da9923f251@209.200.246.148:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=uTmb-ytXsx8p0fkBz7A76SHpWk7_oVutIA4LGTE8BQk&sid=f98843107912e782&sni=www.cloudflare.com# By EbraSha 🧠",
       "host": "209.200.246.148",
@@ -692,10 +692,10 @@
     }
   },
   "2.24.124.64": {
-    "ok": 7.589268973944429,
-    "fail": 2.4107310260555734,
+    "ok": 7.830342076549986,
+    "fail": 2.169657923450016,
     "first_seen": "2026-08-24T16:50:21.166550+00:00",
-    "last_seen": "2026-12-01T06:37:36.945773+00:00",
+    "last_seen": "2026-12-02T05:38:16.118885+00:00",
     "node": {
       "raw": "vless://719b9354-45e2-4718-8709-d965b64554db@2.24.124.64:443?security=reality&encryption=none&pbk=zpXR6Y36C8qUCIVk2p_j8C9KGeBk5xisLw66j3WFOls&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=9f1fc5a631ef3126# By EbraSha 📀",
       "host": "2.24.124.64",
@@ -712,10 +712,10 @@
     }
   },
   "169.40.42.163": {
-    "ok": 9.999999830998176,
-    "fail": 1.6900182599825792e-07,
+    "ok": 9.999999847898358,
+    "fail": 1.5210164339843212e-07,
     "first_seen": "2026-08-25T13:03:33.996871+00:00",
-    "last_seen": "2026-12-01T06:37:36.945531+00:00",
+    "last_seen": "2026-12-02T05:38:16.118590+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.163:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🚨",
       "host": "169.40.42.163",
@@ -732,10 +732,10 @@
     }
   },
   "169.40.42.168": {
-    "ok": 9.56953279,
-    "fail": 0.43046721000000016,
+    "ok": 9.612579511,
+    "fail": 0.38742048900000015,
     "first_seen": "2026-08-25T13:03:33.997129+00:00",
-    "last_seen": "2026-12-01T06:37:36.945693+00:00",
+    "last_seen": "2026-12-02T05:38:16.118791+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@169.40.42.168:443?&security=reality&flow=xtls-rprx-vision&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg&sid=c39cc7310a&fp=ios&sni=yahoo.com&type=tcp&headerType=none&host=yahoo.com&path=%2F# By EbraSha 🥷",
       "host": "169.40.42.168",
@@ -752,10 +752,10 @@
     }
   },
   "145.223.68.58": {
-    "ok": 6.574697238778818,
-    "fail": 3.425302761221182,
+    "ok": 6.917227514900936,
+    "fail": 3.082772485099064,
     "first_seen": "2026-08-28T20:13:10.111920+00:00",
-    "last_seen": "2026-12-01T06:37:36.945792+00:00",
+    "last_seen": "2026-12-02T05:38:16.118910+00:00",
     "node": {
       "raw": "vless://edb50d20-2d3e-4c1e-8a75-a17168a89aa5@145.223.68.58:443?security=reality&type=tcp&packetEncoding=none&allowInsecure=1&sni=www.cloudflare.com&fp=firefox&flow=xtls-rprx-vision&sid=a44ff7d2e80213c2&pbk=qc2DcqT9zPPZr6ePZ7ukxACWrYhRNIBjDIjCK7veyQg# By EbraSha 🪖",
       "host": "145.223.68.58",
@@ -772,10 +772,10 @@
     }
   },
   "109.248.170.119": {
-    "ok": 9.973022781722518,
-    "fail": 0.02697721827745034,
+    "ok": 9.975720503550267,
+    "fail": 0.02427949644970531,
     "first_seen": "2026-09-04T04:11:50.566794+00:00",
-    "last_seen": "2026-12-01T06:37:36.945595+00:00",
+    "last_seen": "2026-12-02T05:38:16.118674+00:00",
     "node": {
       "raw": "vless://b573cefb-7bc7-4a42-b407-b8b534e66773@109.248.170.119:13447?security=reality&fp=chrome&pbk=_0wM2ep44eAcrgf5PflKaBivknCWT6kMvQBQUoScCkE&sid=83&sni=yahoo.com# By EbraSha 🕷️",
       "host": "109.248.170.119",
@@ -792,10 +792,10 @@
     }
   },
   "82.39.171.12": {
-    "ok": 9.999993585912733,
-    "fail": 6.414087146593168e-06,
+    "ok": 9.99999422732146,
+    "fail": 5.772678431933851e-06,
     "first_seen": "2026-09-05T10:28:57.268548+00:00",
-    "last_seen": "2026-12-01T06:37:36.945565+00:00",
+    "last_seen": "2026-12-02T05:38:16.118639+00:00",
     "node": {
       "raw": "vless://d65cc14c-f53f-4fe2-b262-97856601319c@82.39.171.12:443?security=reality&type=tcp&packetEncoding=xudp&sni=yahoo.com&fp=chrome&flow=xtls-rprx-vision&sid=c39cc7310a&pbk=e2RLf57Li_-MDZGE9ss1BWPgP54mqRb5PfXhW2jcVVg#EPODONIOS",
       "host": "82.39.171.12",
@@ -812,10 +812,10 @@
     }
   },
   "47.251.108.158": {
-    "ok": 7.364115810989549,
-    "fail": 2.635884189010373,
+    "ok": 7.627704229890594,
+    "fail": 2.3722957701093357,
     "first_seen": "2026-09-05T22:04:19.278389+00:00",
-    "last_seen": "2026-11-30T15:08:19.414674+00:00",
+    "last_seen": "2026-12-02T05:38:16.118892+00:00",
     "node": {
       "raw": "vless://975fc322-6e38-434b-a53c-d39fed49b9a9@47.251.108.158:443?security=reality&sni=www.cloudflare.com&fp=chrome&pbk=SmgYcFIvvFXW3xh4gvGhIJuQsaZvWkAylcjB6TEddEs&sid=896f52ba2cfca903&type=tcp&flow=xtls-rprx-vision&encryption=none# By EbraSha 📶",
       "host": "47.251.108.158",
@@ -832,10 +832,10 @@
     }
   },
   "46.28.67.55": {
-    "ok": 9.85588660856544,
-    "fail": 0.1441133914341278,
+    "ok": 9.870297947708895,
+    "fail": 0.12970205229071502,
     "first_seen": "2026-09-09T16:29:02.896467+00:00",
-    "last_seen": "2026-12-01T06:37:36.945672+00:00",
+    "last_seen": "2026-12-02T05:38:16.118767+00:00",
     "node": {
       "raw": "vless://d1a6a033-fdbd-46a6-a177-3370ba042b9f@46.28.67.55:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad&encryption=none&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=i2dJ1_XGDpp50qpEclh6SWSWkxt4B0t2hi2qOVQbeSU&sid=d06d78e974491b6e&type=tcp&headerType=none# By EbraSha ⌨️",
       "host": "46.28.67.55",
@@ -852,10 +852,10 @@
     }
   },
   "82.118.22.161": {
-    "ok": 7.830987356914193,
-    "fail": 2.1690126430852708,
+    "ok": 8.047888621222775,
+    "fail": 1.9521113787767437,
     "first_seen": "2026-09-10T00:05:06.421632+00:00",
-    "last_seen": "2026-12-01T06:37:36.945760+00:00",
+    "last_seen": "2026-12-02T05:38:16.118869+00:00",
     "node": {
       "raw": "vless://05488656-d4bf-4634-8b2e-e4ff5a56c7e2@82.118.22.161:443?encryption=none&flow=xtls-rprx-vision&type=raw&headerType=none&security=reality&fp=safari&pbk=xY1KpNxaIGmi6jfeudYQ_aaLGQqWK_uHStnwUFd2_2E&sni=www.cloudflare.com&sid=fa3ea655619a3e78# By EbraSha 📱",
       "host": "82.118.22.161",
@@ -872,10 +872,10 @@
     }
   },
   "195.123.213.28": {
-    "ok": 9.471302822440094,
-    "fail": 0.5286971775577948,
+    "ok": 9.524172540196085,
+    "fail": 0.4758274598020153,
     "first_seen": "2026-09-10T00:05:06.422085+00:00",
-    "last_seen": "2026-12-01T06:37:36.945700+00:00",
+    "last_seen": "2026-12-02T05:38:16.118798+00:00",
     "node": {
       "raw": "vless://02fcc1a4-ee90-4970-8bbb-4ffaa8109d24@195.123.213.28:443/?type=tcp&encryption=none&flow=xtls-rprx-vision&sni=www.cloudflare.com&security=reality&pbk=NMgy1XgCSXExOg6Tg8xG9lCWttMF6sjdpB41lZy6FWo&sid=5c256336e3b673fa# By EbraSha 🌍",
       "host": "195.123.213.28",
@@ -892,10 +892,10 @@
     }
   },
   "45.90.59.15": {
-    "ok": 9.762059437595608,
-    "fail": 0.23794056240365555,
+    "ok": 9.785853493836047,
+    "fail": 0.21414650616329,
     "first_seen": "2026-09-10T17:41:25.837452+00:00",
-    "last_seen": "2026-12-01T06:37:36.945679+00:00",
+    "last_seen": "2026-12-02T05:38:16.118774+00:00",
     "node": {
       "raw": "vless://3950b45e-740d-4dca-ac95-505ec8534592@45.90.59.15:443?&security=reality&flow=xtls-rprx-vision&pbk=P7S4UPFlQbmiBr4txyy8NZIMTrmO3UdxyH16WBU-YzY&sid=19253fae84102271&fp=firefox&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F# By EbraSha 🕹️",
       "host": "45.90.59.15",
@@ -912,10 +912,10 @@
     }
   },
   "85.90.197.220": {
-    "ok": 6.688815866808381,
-    "fail": 3.3111841331900798,
+    "ok": 7.019934280127543,
+    "fail": 2.980065719871072,
     "first_seen": "2026-09-12T00:07:40.662498+00:00",
-    "last_seen": "2026-12-01T06:37:36.945785+00:00",
+    "last_seen": "2026-12-02T05:38:16.118928+00:00",
     "node": {
       "raw": "vless://8f704ed6-9a1a-4d04-94dd-1bff501716de@85.90.197.220:443?encryption=none&type=tcp&flow=xtls-rprx-vision&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=biNcdU5mywtNw-KyPpLHindBxdEyAolT1WJ26N0b7y4&sid=94acb54627612d43&allowInsecure=1# By EbraSha 🕹️",
       "host": "85.90.197.220",
@@ -932,10 +932,10 @@
     }
   },
   "82.118.19.153": {
-    "ok": 8.679389815147541,
-    "fail": 1.3206101848505594,
+    "ok": 8.811450833632787,
+    "fail": 1.1885491663655035,
     "first_seen": "2026-09-12T12:10:06.556878+00:00",
-    "last_seen": "2026-12-01T06:37:36.945712+00:00",
+    "last_seen": "2026-12-02T05:38:16.118814+00:00",
     "node": {
       "raw": "vless://adcaa148-7c66-4282-a81a-99ec8afa029d@82.118.19.153:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=Tiuy8om5Lk0pWL95-8LaFFTwH0vbURVMoOkaW9xGaiE&sid=670ed9f350bd8ee0&sni=www.cloudflare.com# By EbraSha 🕷️",
       "host": "82.118.19.153",
@@ -952,10 +952,10 @@
     }
   },
   "82.118.16.187": {
-    "ok": 9.919933866248138,
-    "fail": 0.080066133749751,
+    "ok": 9.927940479623325,
+    "fail": 0.07205952037477589,
     "first_seen": "2026-09-12T16:58:39.618107+00:00",
-    "last_seen": "2026-12-01T06:37:36.945624+00:00",
+    "last_seen": "2026-12-02T05:38:16.118709+00:00",
     "node": {
       "raw": "vless://dc2259c4-388e-4285-ba18-df619b6672b6@82.118.16.187:443?&security=reality&flow=xtls-rprx-vision&pbk=R5ycsjJ-v024902dMSqTsSdqxUwCFEXMebdBEWFt9VU&sid=cd6065902eea7a02&fp=chrome&sni=www.cloudflare.com&type=tcp&headerType=none&host=www.cloudflare.com&path=%2F# By EbraSha 💻",
       "host": "82.118.16.187",
@@ -972,10 +972,10 @@
     }
   },
   "46.28.71.247": {
-    "ok": 7.298833276108268,
-    "fail": 2.701166723888835,
+    "ok": 7.568949948497441,
+    "fail": 2.4310500514999513,
     "first_seen": "2026-09-13T16:07:01.090422+00:00",
-    "last_seen": "2026-12-01T06:37:36.945818+00:00",
+    "last_seen": "2026-12-02T05:38:16.118900+00:00",
     "node": {
       "raw": "vless://12c53e32-e589-47d6-b857-e4132294f767@46.28.71.247:443?flow=xtls-rprx-vision&fp=firefox&pbk=v4MuZIvFrTPT5GHMSaPryUAbIZlLstmsUTzmC1E-JTE&security=reality&sid=0dfc23fe80778c00&sni=www.cloudflare.com# By EbraSha 🚧",
       "host": "46.28.71.247",
@@ -992,10 +992,10 @@
     }
   },
   "195.211.98.43": {
-    "ok": 7.614329692049329,
-    "fail": 2.3856703079268176,
+    "ok": 7.852896722844396,
+    "fail": 2.147103277134136,
     "first_seen": "2026-09-18T11:04:02.276688+00:00",
-    "last_seen": "2026-12-01T06:37:36.945767+00:00",
+    "last_seen": "2026-12-02T05:38:16.118877+00:00",
     "node": {
       "raw": "vless://1b4b11d5-4c2d-4533-9a55-636757cdee94@195.211.98.43:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=firefox&pbk=xPnpkXu5qfwIArlHKvJsqKJnGdGbJK1tT2GzWMyLohA&sid=9c56fddf237e8eaf&sni=www.cloudflare.com# By EbraSha 📼",
       "host": "195.211.98.43",
@@ -1012,10 +1012,10 @@
     }
   },
   "195.123.240.65": {
-    "ok": 8.240787694797802,
-    "fail": 1.75921230515731,
+    "ok": 8.416708925318023,
+    "fail": 1.5832910746415791,
     "first_seen": "2026-09-19T17:12:19.535744+00:00",
-    "last_seen": "2026-12-01T06:37:36.945747+00:00",
+    "last_seen": "2026-12-02T05:38:16.118852+00:00",
     "node": {
       "raw": "vless://ce18d0eb-5c71-41f9-96e5-1632e22456e4@195.123.240.65:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=ios&pbk=StPbcmBuzpuYUfa4oZ5SI3Bq1OSF_-oU1vp2AcyvQVE&sid=19296c9f1bf9c7b1&sni=www.cloudflare.com# By EbraSha 🐉",
       "host": "195.123.240.65",
@@ -1032,10 +1032,10 @@
     }
   },
   "38.180.206.44": {
-    "ok": 9.90886253432681,
-    "fail": 0.09113746321323914,
+    "ok": 9.917976280894129,
+    "fail": 0.08202371689191522,
     "first_seen": "2026-09-28T20:32:27.135978+00:00",
-    "last_seen": "2026-12-01T06:37:36.945658+00:00",
+    "last_seen": "2026-12-02T05:38:16.118751+00:00",
     "node": {
       "raw": "vless://a80acd3a-3df5-40b5-a54a-29bb18056115@38.180.206.44:48982?mode=auto&path=%2F&security=reality&encryption=none&pbk=A1ygNS8bIvKp7ZlUnjjHX_Z2AS_e4suvSs_IkWICvGE&fp=safari&type=xhttp&sni=cdn3-88.yahoo.com# By EbraSha 🚨",
       "host": "38.180.206.44",
@@ -1052,10 +1052,10 @@
     }
   },
   "206.206.78.36": {
-    "ok": 8.628009436211169,
-    "fail": 1.3719904424627622,
+    "ok": 8.765208492590052,
+    "fail": 1.234791398216486,
     "first_seen": "2026-09-29T22:11:36.144178+00:00",
-    "last_seen": "2026-12-01T06:37:36.945719+00:00",
+    "last_seen": "2026-12-02T05:38:16.118820+00:00",
     "node": {
       "raw": "vless://e3f0c894-0f76-4683-a751-6a93da8fd14d@206.206.78.36:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=UOLfRKeEoVxkp-APTF2OlvFkKSoiR2mWzUuhSWxcVmQ&sid=133a3f10a1581047&sni=www.cloudflare.com# By EbraSha 🌌",
       "host": "206.206.78.36",
@@ -1072,10 +1072,10 @@
     }
   },
   "jdwacdi.cvewfjg.shop": {
-    "ok": 9.911370610964502,
-    "fail": 0.08862938119652508,
+    "ok": 9.920233549868051,
+    "fail": 0.07976644307687257,
     "first_seen": "2026-10-01T19:27:50.512786+00:00",
-    "last_seen": "2026-12-01T06:37:36.945631+00:00",
+    "last_seen": "2026-12-02T05:38:16.118717+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwacdi.cvewfjg.shop:443?encryption=none&flow=xtls-rprx-vision&type=raw&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&sid=7a76f3c4b9dd&headertype=none# By EbraSha 🛸",
       "host": "jdwacdi.cvewfjg.shop",
@@ -1092,10 +1092,10 @@
     }
   },
   "152.53.127.214": {
-    "ok": 9.999999989246948,
+    "ok": 9.999999990322253,
     "fail": 0.0,
     "first_seen": "2026-10-02T12:23:14.906549+00:00",
-    "last_seen": "2026-12-01T06:37:36.945454+00:00",
+    "last_seen": "2026-12-02T05:38:16.118479+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.127.214:443?type=tcp&security=reality&encryption=none&flow=xtls-rprx-vision&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&sid=7a76f3c4b9dd&sni=www.cloudflare.com# By EbraSha 🧪",
       "host": "152.53.127.214",
@@ -1112,10 +1112,10 @@
     }
   },
   "152.53.236.182": {
-    "ok": 9.91137060685564,
-    "fail": 0.08862938119652508,
+    "ok": 9.920233546170076,
+    "fail": 0.07976644307687257,
     "first_seen": "2026-10-02T19:11:47.894948+00:00",
-    "last_seen": "2026-12-01T06:37:36.945637+00:00",
+    "last_seen": "2026-12-02T05:38:16.118726+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.236.182:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&security=reality&sid=7a76f3c4b9dd&sni=www.cloudflare.com&type=tcp# By EbraSha 🧨",
       "host": "152.53.236.182",
@@ -1132,10 +1132,10 @@
     }
   },
   "jdvymxi.cvewfjg.shop": {
-    "ok": 9.999999988052165,
+    "ok": 9.999999989246948,
     "fail": 0.0,
     "first_seen": "2026-10-02T19:11:47.894973+00:00",
-    "last_seen": "2026-12-01T06:37:36.945472+00:00",
+    "last_seen": "2026-12-02T05:38:16.118494+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdvymxi.cvewfjg.shop:443?security=reality&type=raw&sni=www.cloudflare.com&fp=chrome&flow=xtls-rprx-vision&sid=7a76f3c4b9dd&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&encryption=none# By EbraSha 🧩",
       "host": "jdvymxi.cvewfjg.shop",
@@ -1152,10 +1152,10 @@
     }
   },
   "jdwadgw.cvewfjg.shop": {
-    "ok": 9.999999988052165,
+    "ok": 9.999999989246948,
     "fail": 0.0,
     "first_seen": "2026-10-02T19:11:47.895026+00:00",
-    "last_seen": "2026-12-01T06:37:36.945486+00:00",
+    "last_seen": "2026-12-02T05:38:16.118513+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwadgw.cvewfjg.shop:443?security=reality&encryption=none&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=7a76f3c4b9dd# By EbraSha 🔋",
       "host": "jdwadgw.cvewfjg.shop",
@@ -1172,10 +1172,10 @@
     }
   },
   "152.53.239.182": {
-    "ok": 9.999999988052165,
+    "ok": 9.999999989246948,
     "fail": 0.0,
     "first_seen": "2026-10-02T19:11:47.895376+00:00",
-    "last_seen": "2026-12-01T06:37:36.945494+00:00",
+    "last_seen": "2026-12-02T05:38:16.118526+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.239.182:443?encryption=none&flow=xtls-rprx-vision&fp=firefox&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&security=reality&sid=7a76f3c4b9dd&sni=www.cloudflare.com&type=tcp# By EbraSha 🖥️",
       "host": "152.53.239.182",
@@ -1192,10 +1192,10 @@
     }
   },
   "jdwabxe.cvewfjg.shop": {
-    "ok": 9.911370605528104,
-    "fail": 0.08862938119652508,
+    "ok": 9.920233544975293,
+    "fail": 0.07976644307687257,
     "first_seen": "2026-10-02T23:44:03.005329+00:00",
-    "last_seen": "2026-12-01T06:37:36.945644+00:00",
+    "last_seen": "2026-12-02T05:38:16.118734+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@jdwabxe.cvewfjg.shop:443?security=reality&encryption=none&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=7a76f3c4b9dd# By EbraSha 🚨",
       "host": "jdwabxe.cvewfjg.shop",
@@ -1212,10 +1212,10 @@
     }
   },
   "152.53.236.22": {
-    "ok": 9.911370605528104,
-    "fail": 0.08862938119652508,
+    "ok": 9.920233544975293,
+    "fail": 0.07976644307687257,
     "first_seen": "2026-10-02T23:44:03.005565+00:00",
-    "last_seen": "2026-12-01T06:37:36.945651+00:00",
+    "last_seen": "2026-12-02T05:38:16.118742+00:00",
     "node": {
       "raw": "vless://711c018e-2692-4aa8-93f3-544d83fcd16c@152.53.236.22:443?security=reality&encryption=none&pbk=HyVSZ2OyySwXT-xRhTAqoiuYflIaj_b0Jxm7S1Iq9hs&headerType=none&type=tcp&flow=xtls-rprx-vision&sni=www.cloudflare.com&sid=7a76f3c4b9dd# By EbraSha 🔥",
       "host": "152.53.236.22",
@@ -1232,10 +1232,10 @@
     }
   },
   "47.80.19.173": {
-    "ok": 8.215266078082362,
-    "fail": 1.7847338005915703,
+    "ok": 8.393739470274125,
+    "fail": 1.6062604205324134,
     "first_seen": "2026-10-07T05:36:53.232376+00:00",
-    "last_seen": "2026-12-01T06:37:36.945754+00:00",
+    "last_seen": "2026-12-02T05:38:16.118860+00:00",
     "node": {
       "raw": "vless://319d5ffb-57e8-4bbd-ac0c-5d55d0c253de@47.80.19.173:2053?security=reality&encryption=none&pbk=DfFU5OG93GxB1x25Dl2BTkxKsBTFF4Su4PXYPbYvmms&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=gateway.icloud.com&sid=3c4041d3#EPODONIOS",
       "host": "47.80.19.173",
@@ -1252,8 +1252,8 @@
     }
   },
   "webdisk.jaggyslawa.org": {
-    "ok": 0.7757369646485263,
-    "fail": 9.22426230785403,
+    "ok": 0.6981632681836737,
+    "fail": 9.301836077068627,
     "first_seen": "2026-10-13T21:11:42.158214+00:00",
     "last_seen": "2026-11-22T23:29:44.883601+00:00",
     "node": {
@@ -1272,8 +1272,8 @@
     }
   },
   "46.28.69.123": {
-    "ok": 2.9590215819331007,
-    "fail": 7.040977420128019,
+    "ok": 2.663119423739791,
+    "fail": 7.336879678115218,
     "first_seen": "2026-10-14T13:37:17.204205+00:00",
     "last_seen": "2026-11-27T04:01:53.110158+00:00",
     "node": {
@@ -1292,8 +1292,8 @@
     }
   },
   "195.123.245.241": {
-    "ok": 6.814688367572031,
-    "fail": 3.185310634489088,
+    "ok": 6.133219530814828,
+    "fail": 3.866779571040179,
     "first_seen": "2026-10-14T13:37:17.204628+00:00",
     "last_seen": "2026-11-30T03:16:23.034830+00:00",
     "node": {
@@ -1312,8 +1312,8 @@
     }
   },
   "195.123.235.183": {
-    "ok": 2.4070714582263544,
-    "fail": 7.592927543834764,
+    "ok": 2.166364312403719,
+    "fail": 7.833634789451288,
     "first_seen": "2026-10-14T13:37:17.204654+00:00",
     "last_seen": "2026-11-27T04:01:53.110188+00:00",
     "node": {
@@ -1332,10 +1332,10 @@
     }
   },
   "5.34.177.164": {
-    "ok": 8.316651342882757,
-    "fail": 1.6833476591783643,
+    "ok": 8.484986208594481,
+    "fail": 1.5150128932605278,
     "first_seen": "2026-10-14T13:37:17.204705+00:00",
-    "last_seen": "2026-12-01T06:37:36.945741+00:00",
+    "last_seen": "2026-12-02T05:38:16.118844+00:00",
     "node": {
       "raw": "vless://ca678d26-5435-4d13-b378-06c4c3b070ff@5.34.177.164:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=cwWhNuekusD1iPZZ--7G891dU9PCacxyCYwsZxOApHA&sid=b2efed6d157e7bb0&sni=gateway.icloud.com# By EbraSha 🐺",
       "host": "5.34.177.164",
@@ -1352,10 +1352,10 @@
     }
   },
   "195.123.226.21": {
-    "ok": 9.291684080833459,
-    "fail": 0.7083140413684754,
+    "ok": 9.362515672750114,
+    "fail": 0.6374826372316279,
     "first_seen": "2026-10-14T18:32:08.102732+00:00",
-    "last_seen": "2026-12-01T06:37:36.945706+00:00",
+    "last_seen": "2026-12-02T05:38:16.118806+00:00",
     "node": {
       "raw": "vless://6589c320-db68-43cd-a273-b46299bab355@195.123.226.21:443?type=tcp&security=reality&flow=xtls-rprx-vision&fp=chrome&pbk=rabtI-ymNXBUvYYRwAw8DiR-1pdP7U0WPIaCBHEkgzo&sid=77bb0d07bddbc832&sni=gateway.icloud.com# By EbraSha 📶",
       "host": "195.123.226.21",
@@ -1372,8 +1372,8 @@
     }
   },
   "107.181.151.128": {
-    "ok": 0.7759572126952831,
-    "fail": 9.224041266288285,
+    "ok": 0.6983614914257548,
+    "fail": 9.301637139659457,
     "first_seen": "2026-10-15T11:19:02.900445+00:00",
     "last_seen": "2026-11-22T23:29:44.883593+00:00",
     "node": {
@@ -1392,8 +1392,8 @@
     }
   },
   "511.150333.xyz": {
-    "ok": 2.8217948398054227,
-    "fail": 7.178205107967684,
+    "ok": 2.5396153558248806,
+    "fail": 7.460384597170916,
     "first_seen": "2026-10-15T11:19:02.900819+00:00",
     "last_seen": "2026-11-26T00:08:17.774058+00:00",
     "node": {
@@ -1412,8 +1412,8 @@
     }
   },
   "103.106.229.37": {
-    "ok": 2.823113166284713,
-    "fail": 7.176883653647775,
+    "ok": 2.5408018496562415,
+    "fail": 7.459195288282998,
     "first_seen": "2026-10-17T12:09:13.409342+00:00",
     "last_seen": "2026-11-26T00:08:17.774043+00:00",
     "node": {
@@ -1432,10 +1432,10 @@
     }
   },
   "510.150333.xyz": {
-    "ok": 9.999135648619253,
-    "fail": 0.0008595044557171439,
+    "ok": 9.999222083757328,
+    "fail": 0.0007735540101454295,
     "first_seen": "2026-10-20T21:31:46.221159+00:00",
-    "last_seen": "2026-12-01T06:37:36.945587+00:00",
+    "last_seen": "2026-12-02T05:38:16.118665+00:00",
     "node": {
       "raw": "vless://67952583-8572-42e1-943d-0602794f885b@510.150333.xyz:21003?security=reality&encryption=none&pbk=IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA&headerType=none&type=tcp&sni=www.cloudflare.com&sid=f3602a3a1cf928b7#EPODONIOS",
       "host": "510.150333.xyz",
@@ -1452,8 +1452,8 @@
     }
   },
   "ai.smrtai.top": {
-    "ok": 0.7359525825418891,
-    "fail": 9.26402623037499,
+    "ok": 0.6623573242877002,
+    "fail": 9.337623607337491,
     "first_seen": "2026-10-22T11:38:08.987631+00:00",
     "last_seen": "2026-11-21T06:46:57.826828+00:00",
     "node": {
@@ -1472,10 +1472,10 @@
     }
   },
   "in.smrtai.top": {
-    "ok": 9.87840215832631,
-    "fail": 0.12157665459056936,
+    "ok": 9.89056194249368,
+    "fail": 0.10941898913151243,
     "first_seen": "2026-10-22T11:38:08.987741+00:00",
-    "last_seen": "2026-12-01T06:37:36.945665+00:00",
+    "last_seen": "2026-12-02T05:38:16.118759+00:00",
     "node": {
       "raw": "vless://6bdc8320-7eae-46fc-be08-f5f54e65dfc8@in.smrtai.top:443?encryption=none&security=reality&sni=www.cloudflare.com&fp=chrome&pbk=3LbVuwKpQv55GngyRhvGl9KyAHIDAgvJx_VRM5mUD2Q&sid=6bdc8320&type=tcp#EPODONIOS",
       "host": "in.smrtai.top",
@@ -1492,8 +1492,8 @@
     }
   },
   "netx.smrtai.top": {
-    "ok": 2.5418396714362554,
-    "fail": 7.458134171671,
+    "ok": 2.28765570429263,
+    "fail": 7.7123207545039,
     "first_seen": "2026-10-22T21:28:50.451525+00:00",
     "last_seen": "2026-11-25T14:06:02.922626+00:00",
     "node": {
@@ -1512,8 +1512,8 @@
     }
   },
   "161.97.66.16": {
-    "ok": 0.7325786299966497,
-    "fail": 9.267182317413365,
+    "ok": 0.6593207669969847,
+    "fail": 9.340464085672028,
     "first_seen": "2026-10-27T17:57:18.182335+00:00",
     "last_seen": "2026-11-21T06:46:57.826836+00:00",
     "node": {
